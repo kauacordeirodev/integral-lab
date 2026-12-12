@@ -1,0 +1,11 @@
+{
+  "name": "integrallab",
+  "version": "3.0.0",
+  "private": true,
+  "description": "Somas de Riemann, áreas entre curvas e sólidos de revolução, no navegador.",
+  "type": "module",
+  "scripts": {
+    "start": "npx --yes serve -l 8080 .",
+    "test": "node --test"
+  }
+}
